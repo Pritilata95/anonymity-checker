@@ -1,6 +1,6 @@
 # Anonymity & Metadata Leak Scanner
 
-A lightweight, dependency-free Bash utility designed to detect accidental identity leaks in code repositories before double-blind peer review submissions (such as ESWC, NeurIPS, ACL, etc.).
+A lightweight, dependency-free Bash utility that detects accidental identity leaks in code repositories before double-blind peer review submissions (e.g., ESWC, NeurIPS, ACL).
 
 ## What It Checks
 
